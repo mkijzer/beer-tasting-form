@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jorrit's Bierproeverij Proefformulier</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>Jorrit's Bierproeverij Proefformulier</header>
+    <div id="overlay" class="hidden"></div>
+
+    <form id="beerForm">
+      <h2>Algemene Informatie</h2>
+      <label for="naam">Naam van het bier:</label>
+      <input type="text" id="naam" name="naam" required />
+
+      <label for="brouwerij">Brouwerij:</label>
+      <input type="text" id="brouwerij" name="brouwerij" />
+
+      <label for="datum">Datum:</label>
+      <input type="date" id="datum" name="datum" />
+
+      <label for="alcohol">Alcoholpercentage:</label>
+      <select id="alcohol" name="alcohol">
+        <option value="" disabled>Kies percentage</option>
+        <option value="1.0">1.0</option>
+        <option value="1.1">1.1</option>
+        <option value="1.2">1.2</option>
+        <option value="1.3">1.3</option>
+        <option value="1.4">1.4</option>
+        <option value="1.5">1.5</option>
+        <option value="1.6">1.6</option>
+        <option value="1.7">1.7</option>
+        <option value="1.8">1.8</option>
+        <option value="1.9">1.9</option>
+        <option value="2.0">2.0</option>
+        <option value="2.1">2.1</option>
+        <option value="2.2">2.2</option>
+        <option value="2.3">2.3</option>
+        <option value="2.4">2.4</option>
+        <option value="2.5">2.5</option>
+        <option value="2.6">2.6</option>
+        <option value="2.7">2.7</option>
+        <option value="2.8">2.8</option>
+        <option value="2.9">2.9</option>
+        <option value="3.0">3.0</option>
+        <option value="3.1">3.1</option>
+        <option value="3.2">3.2</option>
+        <option value="3.3">3.3</option>
+        <option value="3.4">3.4</option>
+        <option value="3.5">3.5</option>
+        <option value="3.6">3.6</option>
+        <option value="3.7">3.7</option>
+        <option value="3.8">3.8</option>
+        <option value="3.9">3.9</option>
+        <option value="4.0">4.0</option>
+        <option value="4.1">4.1</option>
+        <option value="4.2">4.2</option>
+        <option value="4.3">4.3</option>
+        <option value="4.4">4.4</option>
+        <option value="4.5">4.5</option>
+        <option value="4.6">4.6</option>
+        <option value="4.7">4.7</option>
+        <option value="4.8">4.8</option>
+        <option value="4.9">4.9</option>
+        <option value="5.0" selected>5.0</option>
+        <option value="5.1">5.1</option>
+        <option value="5.2">5.2</option>
+        <option value="5.3">5.3</option>
+        <option value="5.4">5.4</option>
+        <option value="5.5">5.5</option>
+        <option value="5.6">5.6</option>
+        <option value="5.7">5.7</option>
+        <option value="5.8">5.8</option>
+        <option value="5.9">5.9</option>
+        <option value="6.0">6.0</option>
+        <option value="6.1">6.1</option>
+        <option value="6.2">6.2</option>
+        <option value="6.3">6.3</option>
+        <option value="6.4">6.4</option>
+        <option value="6.5">6.5</option>
+        <option value="6.6">6.6</option>
+        <option value="6.7">6.7</option>
+        <option value="6.8">6.8</option>
+        <option value="6.9">6.9</option>
+        <option value="7.0">7.0</option>
+        <option value="7.1">7.1</option>
+        <option value="7.2">7.2</option>
+        <option value="7.3">7.3</option>
+        <option value="7.4">7.4</option>
+        <option value="7.5">7.5</option>
+        <option value="7.6">7.6</option>
+        <option value="7.7">7.7</option>
+        <option value="7.8">7.8</option>
+        <option value="7.9">7.9</option>
+        <option value="8.0">8.0</option>
+        <option value="8.1">8.1</option>
+        <option value="8.2">8.2</option>
+        <option value="8.3">8.3</option>
+        <option value="8.4">8.4</option>
+        <option value="8.5">8.5</option>
+        <option value="8.6">8.6</option>
+        <option value="8.7">8.7</option>
+        <option value="8.8">8.8</option>
+        <option value="8.9">8.9</option>
+        <option value="9.0">9.0</option>
+        <option value="9.1">9.1</option>
+        <option value="9.2">9.2</option>
+        <option value="9.3">9.3</option>
+        <option value="9.4">9.4</option>
+        <option value="9.5">5.5</option>
+        <option value="9.6">9.6</option>
+        <option value="9.7">9.7</option>
+        <option value="9.8">9.8</option>
+        <option value="9.9">9.9</option>
+        <option value="10.0">10.0</option>
+      </select>
+
+      <label for="glasvorm">Glasvorm:</label>
+      <select id="glasvorm" name="glasvorm">
+        <option value="" disabled selected>Kies glasvorm</option>
+        <option value="Tulp">Tulp</option>
+        <option value="Pint">Pint</option>
+        <option value="Kelk">Kelk</option>
+        <option value="Andere">Andere</option>
+      </select>
+
+      <label>Foto van het bier:</label>
+      <input type="file" name="foto" id="foto" accept="image/*" />
+      <img id="photoPreview" src="#" alt="Foto preview" />
+
+      <h2>Aroma</h2>
+      <p>Wat ruik je?</p>
+      <div class="slider-group">
+        <label>Fruitig <span class="value">0</span></label>
+        <input type="range" name="aroma_fruitig" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Kruidig <span class="value">0</span></label>
+        <input type="range" name="aroma_kruidig" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Moutig <span class="value">0</span></label>
+        <input type="range" name="aroma_moutig" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Hoppig <span class="value">0</span></label>
+        <input type="range" name="aroma_hoppig" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+
+      <h2>Visueel</h2>
+      <div class="slider-group">
+        <label>Helderheid <span class="value">0</span></label>
+        <input
+          type="range"
+          name="visueel_helderheid"
+          min="0"
+          max="10"
+          value="0"
+        />
+        <div class="slider-labels"><span>Troebel</span><span>Helder</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Schuim <span class="value">0</span></label>
+        <input type="range" name="visueel_schuim" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Schuimstabiliteit <span class="value">0</span></label>
+        <input
+          type="range"
+          name="visueel_schuimstabiliteit"
+          min="0"
+          max="10"
+          value="0"
+        />
+        <div class="slider-labels">
+          <span>Zakt in</span><span>Stabiel</span>
+        </div>
+      </div>
+
+      <label>Kleur van het bier:</label>
+      <input type="color" name="kleur" value="#ffffff" />
+
+      <h2>Smaak</h2>
+      <p>Wat proef je?</p>
+      <div class="slider-group">
+        <label>Zoet <span class="value">0</span></label>
+        <input type="range" name="smaak_zoet" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Bitter <span class="value">0</span></label>
+        <input type="range" name="smaak_bitter" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Zuur <span class="value">0</span></label>
+        <input type="range" name="smaak_zuur" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Zout <span class="value">0</span></label>
+        <input type="range" name="smaak_zout" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Weinig</span><span>Veel</span></div>
+      </div>
+
+      <h2>Mondgevoel</h2>
+      <div class="slider-group">
+        <label>Body <span class="value">0</span></label>
+        <input type="range" name="mondgevoel_body" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Dun</span><span>Vol</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Koolzuur <span class="value">0</span></label>
+        <input
+          type="range"
+          name="mondgevoel_koolzuur"
+          min="0"
+          max="10"
+          value="0"
+        />
+        <div class="slider-labels"><span>Veel</span><span>Weinig</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Alcohol <span class="value">0</span></label>
+        <input
+          type="range"
+          name="mondgevoel_alcohol"
+          min="0"
+          max="10"
+          value="0"
+        />
+        <div class="slider-labels"><span>Zacht</span><span>Scherp</span></div>
+      </div>
+
+      <h2>Nasmaak</h2>
+      <div class="slider-group">
+        <label>Volheid <span class="value">0</span></label>
+        <input type="range" name="nasmaak_volheid" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Droog</span><span>Zoet</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Intensiteit <span class="value">0</span></label>
+        <input
+          type="range"
+          name="nasmaak_intensiteit"
+          min="0"
+          max="10"
+          value="0"
+        />
+        <div class="slider-labels"><span>Zwak</span><span>Intens</span></div>
+      </div>
+      <div class="slider-group">
+        <label>Tijd <span class="value">0</span></label>
+        <input type="range" name="nasmaak_tijd" min="0" max="10" value="0" />
+        <div class="slider-labels"><span>Kort</span><span>Lang</span></div>
+      </div>
+
+      <h2>Aanvullende Informatie</h2>
+      <textarea id="aanvullend" name="aanvullend" rows="4"></textarea>
+
+      <h2>Score</h2>
+      <div class="final-score">
+        <label for="eindscore">Score</label>
+        <select id="eindscore" name="eindscore">
+          <option value="" disabled>Kies score</option>
+          <option value="1.0">1.0</option>
+          <option value="1.1">1.1</option>
+          <option value="1.2">1.2</option>
+          <option value="1.3">1.3</option>
+          <option value="1.4">1.4</option>
+          <option value="1.5">1.5</option>
+          <option value="1.6">1.6</option>
+          <option value="1.7">1.7</option>
+          <option value="1.8">1.8</option>
+          <option value="1.9">1.9</option>
+          <option value="2.0">2.0</option>
+          <option value="2.1">2.1</option>
+          <option value="2.2">2.2</option>
+          <option value="2.3">2.3</option>
+          <option value="2.4">2.4</option>
+          <option value="2.5">2.5</option>
+          <option value="2.6">2.6</option>
+          <option value="2.7">2.7</option>
+          <option value="2.8">2.8</option>
+          <option value="2.9">2.9</option>
+          <option value="3.0">3.0</option>
+          <option value="3.1">3.1</option>
+          <option value="3.2">3.2</option>
+          <option value="3.3">3.3</option>
+          <option value="3.4">3.4</option>
+          <option value="3.5">3.5</option>
+          <option value="3.6">3.6</option>
+          <option value="3.7">3.7</option>
+          <option value="3.8">3.8</option>
+          <option value="3.9">3.9</option>
+          <option value="4.0">4.0</option>
+          <option value="4.1">4.1</option>
+          <option value="4.2">4.2</option>
+          <option value="4.3">4.3</option>
+          <option value="4.4">4.4</option>
+          <option value="4.5">4.5</option>
+          <option value="4.6">4.6</option>
+          <option value="4.7">4.7</option>
+          <option value="4.8">4.8</option>
+          <option value="4.9">4.9</option>
+          <option value="5.0" selected>5.0</option>
+          <option value="5.1">5.1</option>
+          <option value="5.2">5.2</option>
+          <option value="5.3">5.3</option>
+          <option value="5.4">5.4</option>
+          <option value="5.5">5.5</option>
+          <option value="5.6">5.6</option>
+          <option value="5.7">5.7</option>
+          <option value="5.8">5.8</option>
+          <option value="5.9">5.9</option>
+          <option value="6.0">6.0</option>
+          <option value="6.1">6.1</option>
+          <option value="6.2">6.2</option>
+          <option value="6.3">6.3</option>
+          <option value="6.4">6.4</option>
+          <option value="6.5">6.5</option>
+          <option value="6.6">6.6</option>
+          <option value="6.7">6.7</option>
+          <option value="6.8">6.8</option>
+          <option value="6.9">6.9</option>
+          <option value="7.0">7.0</option>
+          <option value="7.1">7.1</option>
+          <option value="7.2">7.2</option>
+          <option value="7.3">7.3</option>
+          <option value="7.4">7.4</option>
+          <option value="7.5">7.5</option>
+          <option value="7.6">7.6</option>
+          <option value="7.7">7.7</option>
+          <option value="7.8">7.8</option>
+          <option value="7.9">7.9</option>
+          <option value="8.0">8.0</option>
+          <option value="8.1">8.1</option>
+          <option value="8.2">8.2</option>
+          <option value="8.3">8.3</option>
+          <option value="8.4">8.4</option>
+          <option value="8.5">8.5</option>
+          <option value="8.6">8.6</option>
+          <option value="8.7">8.7</option>
+          <option value="8.8">8.8</option>
+          <option value="8.9">8.9</option>
+          <option value="9.0">9.0</option>
+          <option value="9.1">9.1</option>
+          <option value="9.2">9.2</option>
+          <option value="9.3">9.3</option>
+          <option value="9.4">9.4</option>
+          <option value="9.5">9.5</option>
+          <option value="9.6">9.6</option>
+          <option value="9.7">9.7</option>
+          <option value="9.8">9.8</option>
+          <option value="9.9">9.9</option>
+          <option value="10.0">10.0</option>
+        </select>
+      </div>
+
+      <button type="submit" class="save-btn">Bewaar Beoordeling</button>
+    </form>
+
+    <nav>
+      <button id="newEntry">＋</button>
+      <button id="scoreBoard">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="currentColor"
+            d="M15.077 14.692q-.294 0-.493-.199q-.2-.199-.2-.493v-4q0-.294.2-.493q.199-.2.493-.2h2.5q.294 0 .493.2q.2.199.2.493v4q0 .294-.2.493q-.199.2-.493.2zm.192-.884h2.116v-3.616h-2.116zm-8.654 0h2.558q.192 0 .317.125t.125.316t-.125.317t-.317.126h-2.75q-.294 0-.493-.199q-.2-.199-.2-.493v-1.615q0-.29.24-.53t.53-.24h2.23v-1.423H6.174q-.192 0-.317-.125t-.125-.316t.125-.317t.317-.126h2.75q.294 0 .493.199q.2.199.2.493v1.615q0 .29-.24.53t-.53.24h-2.23zm-2.038 4.98q-.69 0-1.153-.462t-.462-1.153V6.943q0-.691.462-1.154t1.153-.462H7.5v-1.5q0-.213.144-.356q.144-.144.357-.144t.356.144t.143.356v1.5h7v-1.5q0-.213.144-.356q.144-.144.357-.144t.356.144t.143.356v1.5h2.923q.69 0 1.153.462t.462 1.153v10.231q0 .69-.462 1.153t-1.153.462zm0-1h6.98v-.826q0-.192.126-.317q.125-.126.316-.126t.317.126t.126.317v.826h6.981q.23 0 .423-.192t.192-.423V6.943q0-.231-.192-.424t-.423-.192h-6.98v.827q0 .192-.126.317q-.125.125-.316.125t-.317-.125t-.126-.317v-.827H4.577q-.23 0-.423.192t-.192.423v10.231q0 .23.192.423t.423.192m-.615 0V6.327zM12 10.865q-.191 0-.317-.125t-.126-.316t.125-.317t.316-.126t.317.125t.126.316t-.125.317t-.316.126m0 3.27q-.191 0-.317-.125t-.126-.317t.125-.317t.316-.126t.317.125t.126.316t-.125.318t-.316.126"
+          />
+        </svg>
+      </button>
+      <button id="savedList">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+        >
+          <path
+            fill="currentColor"
+            fill-rule="evenodd"
+            d="M5 11.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5M3.854 2.146a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708L2 3.293l1.146-1.147a.5.5 0 0 1 .708 0m0 4a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708L2 7.293l1.146-1.147a.5.5 0 0 1 .708 0m0 4a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147l1.146-1.147a.5.5 0 0 1 .708 0"
+          />
+        </svg>
+      </button>
+      <button id="themeToggle">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="currentColor"
+            d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2S2 6.477 2 12s4.477 10 10 10m0-2V4a8 8 0 1 1 0 16"
+          />
+        </svg>
+      </button>
+    </nav>
+
+    <script src="script.js"></script>
+    <script src="theme.js"></script>
+  </body>
+</html>
